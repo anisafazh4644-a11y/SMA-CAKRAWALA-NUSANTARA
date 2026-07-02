@@ -1,0 +1,785 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SMA Cakrawala Nusantara- Eco-Green School</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle cx=%2250%22 cy=%2250%22 r=%2248%22 fill=%22%2315803D%22/></svg>" />
+  <!-- Google Fonts: Montserrat & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+    rel="stylesheet">
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- A. HEADER & NAVIGATION -->
+<header class="header" id="main-header">
+  <div class="top-bar">
+    <!-- ... (top bar content tetap sama) ... -->
+  </div>
+
+  <nav class="navbar container">
+    <div class="nav-inner">
+      <a href="#beranda" class="brand">
+        <div class="brand-logo">SMA<br>CAKRAWALA</div>
+        <div class="brand-text">
+          <span class="brand-title">SMA CAKRAWALA NUSANTARA</span>
+          <span class="brand-subtitle">Unggul, Berkarakter & Peduli Lingkungan</span>
+        </div>
+      </a>
+
+      <ul class="nav-menu desktop-only">
+        <li><a href="#beranda" class="nav-link active" data-section="beranda">Beranda</a></li>
+        <li><a href="#profil" class="nav-link" data-section="profil">Profil</a></li>
+        <li><a href="#berita" class="nav-link" data-section="berita">Berita</a></li>
+        <li><a href="#kurikulum" class="nav-link" data-section="kurikulum">Pendidik</a></li>
+        <li><a href="#fasilitas" class="nav-link" data-section="fasilitas">Fasilitas</a></li>
+        <li><a href="#kesiswaan" class="nav-link" data-section="kesiswaan">Kontak</a></li>
+      </ul>
+
+      <div class="nav-actions desktop-only">
+        <a href="#spmb-section" class="btn-spmb">
+          SPMB 2026
+          <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+            <polyline points="15 3 21 3 21 9" />
+            <line x1="10" y1="14" x2="21" y2="3" />
+          </svg>
+        </a>
+      </div>
+
+      <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Menu">
+        <svg class="icon icon-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-drawer" class="mobile-drawer">
+    <ul class="mobile-menu">
+      <li><a href="#beranda" class="mobile-nav-link active" data-section="beranda">Beranda</a></li>
+      <li><a href="#profil" class="mobile-nav-link" data-section="profil">Profil</a></li>
+      <li><a href="#berita" class="mobile-nav-link" data-section="berita">Berita</a></li>
+      <li><a href="#kurikulum" class="mobile-nav-link" data-section="kurikulum">Pendidik</a></li>
+      <li><a href="#fasilitas" class="mobile-nav-link" data-section="fasilitas">Fasilitas Sekolah</a></li>
+      <li><a href="#kesiswaan" class="mobile-nav-link" data-section="kesiswaan">SPMB</a></li>
+      <li class="mobile-nav-footer">
+        <a href="#spmb-section" class="btn-spmb-mobile">Portal Pendaftaran SPMB 2026/2027</a>
+      </li>
+    </ul>
+  </div>
+</header>
+  <main>
+    <!-- B. HERO SECTION -->
+    <section id="beranda" class="hero">
+      <div id="hero-bg-image" class="hero-bg-image"></div>
+      <div class="hero-bg-overlay"></div>
+      <div class="hero-ambient shape-1"></div>
+      <div class="hero-ambient shape-2"></div>
+
+      <div class="hero-content container">
+        <div class="hero-badge animate-fade-in-up">
+          <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10" />
+            <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76" />
+          </svg>
+          Memajukan Pendidikan Mandiri
+        </div>
+        <h1 id="hero-title" class="hero-title animate-fade-in-up delay-100">SMA CAKRAWALA NUSANTARA</h1>
+        <p id="hero-subtitle" class="hero-subtitle animate-fade-in-up delay-200">Welcome to Our Green School</p>
+        <p id="hero-desc" class="hero-desc animate-fade-in-up delay-300">
+          Membentuk Generasi Berprestasi, Peduli Lingkungan hidup, &amp; Berbudaya IPTEK Berwawasan Global di Jawa Barat.
+        </p>
+        <div id="hero-actions" class="hero-actions animate-fade-in-up delay-400">
+          <a href="#berita" class="btn btn-primary">Mulai Penjelajahan</a>
+          <a href="#profil" class="btn btn-outline-white">Visi &amp; Misi Kami</a>
+        </div>
+      </div>
+
+      <!-- Hero Slider Dots (populated by JS if multiple slides) -->
+      <div id="hero-slider-dots" class="hero-slider-dots"></div>
+    </section>
+
+    <!-- C. QUICK CTA BLOCKS -->
+    <section class="quick-links container">
+      <div class="grid grid-3">
+        <a href="#berita" class="quick-card">
+          <div class="quick-card-icon emerald-bg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+          </div>
+          <div class="quick-card-text">
+            <h3>Informasi Sekolah</h3>
+            <p>Kelulusan, Kenaikan Kelas, & Agenda Kalender Akademik Terbaru.</p>
+            <span class="quick-card-cta emerald-text">Lihat Selengkapnya &rarr;</span>
+          </div>
+        </a>
+<a href="#fasilitas" class="quick-card">
+
+    <div class="quick-card-icon amber-bg">
+
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+        stroke-linecap="round" stroke-linejoin="round">
+
+            <path d="M3 21h18"/>
+            <path d="M5 21V7l7-4 7 4v14"/>
+            <path d="M9 9h.01"/>
+            <path d="M15 9h.01"/>
+            <path d="M9 13h.01"/>
+            <path d="M15 13h.01"/>
+
+        </svg>
+
+    </div>
+
+    <div class="quick-card-text">
+
+        <h3>Fasilitas SMA Cakrawala Nusantara</h3>
+
+        <p>
+            Jelajahi berbagai fasilitas modern yang menunjang proses
+            pembelajaran, pengembangan karakter, dan kegiatan siswa.
+        </p>
+
+        <span class="quick-card-cta amber-text">
+            Lihat Fasilitas →
+        </span>
+
+    </div>
+
+</a>
+
+        <a href="#spmb-section" class="quick-card">
+          <div class="quick-card-icon blue-bg">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+              <path d="M6 12v5c3 3 9 3 12 0v-5" />
+            </svg>
+          </div>
+          <div class="quick-card-text">
+            <h3>Penerimaan Siswa Baru</h3>
+            <p>Layanan pendaftaran SPMB jalur prestasi, kuota, syarat berkas, & seleksi.</p>
+            <span class="quick-card-cta blue-text">Cek Brosur SPMB &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <!-- D. PROFIL SEKOLAH (ABOUT SCHOOL) -->
+    <section id="profil" class="about-school py-section bg-emerald-light">
+      <div class="container grid grid-lg-12 align-center">
+
+        <div class="col-lg-5 about-image-container">
+          <div class="about-image-wrapper border-thick">
+            <img src="Screenshot 2026-06-13 014510.png" alt="SMA Cakrawala Nusantara " class="about-img hover-zoom">
+            <div class="about-img-gradient"></div>
+          </div>
+
+          <div class="accreditation-badge">
+            <div class="accreditation-icon-bg">
+              <svg class="icon text-white" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="8" r="7" />
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88" />
+              </svg>
+            </div>
+            <div>
+              <div class="accreditation-value">A</div>
+              <div class="accreditation-label">BAN-SM Terakreditasi</div>
+            </div>
+          </div>
+
+          <div class="eco-badge animate-bounce">
+            <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+              <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+            </svg>
+          </div>
+        </div>
+
+        <div class="col-lg-7 about-content">
+          <div class="section-label">
+            <span class="line"></span>
+            Profil SMA Cakrawala Nusantara
+          </div>
+          <h2 class="section-title">Melangkah Bersama Menuju Harmoni Ekologi dan Prestasi</h2>
+          <p class="section-desc">SMA Cakrawala Nusantara adalah sekolah menengah atas yang berkomitmen
+            mengintegrasikan standar edukasi akademis unggul dengan kecerdasan ekologis. Sebagai pencetus 'Green School'
+            di wilayah Bandung, kami membina peserta didik untuk tidak hanya melek sains dan teknologi, melainkan
+            juga tanggap dalam melestarikan lingkungan sekitar.</p>
+
+          <div class="tabs-container">
+            <div class="tabs-header">
+              <button class="tab-btn active" data-tab="visi">
+                <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10" />
+                  <circle cx="12" cy="12" r="6" />
+                  <circle cx="12" cy="12" r="2" />
+                </svg>
+                VISI
+                <div class="tab-indicator"></div>
+              </button>
+              <button class="tab-btn" data-tab="misi">
+                <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="3 11 22 2 13 21 11 13 3 11" />
+                </svg>
+                MISI
+              </button>
+            </div>
+
+            <div class="tabs-content">
+              <div id="tab-visi" class="tab-pane active fade-in">
+                <div class="visi-text">
+                  "Mewujudkan insan pendidikan yang agamis, berakhlak mulia, unggul dalam mutu intelektual, berbudaya
+                  lingkungan bersih, serta berdaya saing global."
+                </div>
+              </div>
+              <div id="tab-misi" class="tab-pane fade-in">
+                <ul class="misi-list">
+                  <li>
+                    <svg class="icon sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    <span>Mengembangkan pola pembelajaran aktif, inklusif, inovatif dibingkai nilai ketakwaan.</span>
+                  </li>
+                  <li>
+                    <svg class="icon sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    <span>Membudayakan gerakan peduli lingkungan hidup melalui pengelolaan limbah kreatif dan sanitasi
+                      hijau.</span>
+                  </li>
+                  <li>
+                    <svg class="icon sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    <span>Meningkatkan prestasi akademik dan non-akademik di tingkat provinsi maupun
+                      internasional.</span>
+                  </li>
+                  <li>
+                    <svg class="icon sm text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                      stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" />
+                      <path d="m9 12 2 2 4-4" />
+                    </svg>
+                    <span>Mengintegrasikan kurikulum berbasis kompetensi dengan pembelajaran teknologi digital
+                      mutakhir.</span>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a href="#spmb-section" class="btn btn-primary flex-center gap-sm">
+              <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10Z" />
+                <path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12" />
+              </svg>
+              Ke Buku Tamu
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- E. BERITA & PRESTASI -->
+    <section id="berita" class="py-section bg-slate-light border-y">
+      <div class="container">
+        <div class="berita-header flex-between mb-xl">
+          <div>
+            <div class="section-label-sm">Kabar Terkini SMA Cakrawala Nusantara</div>
+            <h2 class="section-title">Berita & Pengumuman Terbaru</h2>
+          </div>
+
+          <div class="berita-filters flex-gap">
+            <div class="filter-tabs" id="news-filter-tabs">
+              <button class="filter-btn active" data-filter="semua">Semua</button>
+              <button class="filter-btn" data-filter="berita">Berita</button>
+              <button class="filter-btn" data-filter="prestasi">Prestasi</button>
+            </div>
+            <input type="text" id="news-search" class="search-input" placeholder="Cari berita...">
+          </div>
+        </div>
+
+        <div class="grid grid-3" id="news-container">
+          <!-- News articles will be populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- F. TENAGA PENDIDIK -->
+<section id="kurikulum" class="py-section">
+  <div class="container overflow-hidden">
+    <div class="flex-between mb-xl align-end">
+      <div>
+        <div class="section-label-sm">Tenaga Pendidik SMA Cakrawala Nusantara</div>
+        <h2 class="section-title">Profil Guru SMA Cakrawala Nusantara</h2>
+      </div>
+
+      <div class="slider-controls">
+        <button id="slider-prev" class="slider-btn" aria-label="Previous Slide" disabled>
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m15 18-6-6 6-6" />
+          </svg>
+        </button>
+        <button id="slider-next" class="slider-btn" aria-label="Next Slide">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="m9 18 6-6-6-6" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Slider Viewport -->
+    <div class="slider-viewport" id="teacher-slider-viewport">
+      <div class="slider-track" id="teacher-slider-track">
+        <!-- Teacher items populated by JS -->
+      </div>
+    </div>
+
+    <div class="slider-dots" id="teacher-slider-dots">
+      <!-- Dots populated by JS -->
+    </div>
+
+    <div class="center mt-xl">
+      <a href="#spmb-section" class="btn btn-outline-emerald">
+        <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path
+            d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+        </svg>
+        Kontak Konsultasi & Direktori Lengkap &rarr;
+      </a>
+    </div>
+  </div>
+</section>
+
+    <!-- G. FASILITAS -->
+<<section id="fasilitas" class="py-section bg-emerald-dark facilities-section">
+  <div class="bg-micro-grid"></div>
+  <div class="container relative z-10">
+    <div class="center max-w-2xl mx-auto mb-2xl">
+      <div class="section-label-sm" style="color: #6ee7b7;">Sistem Integrasi Kampus</div>
+      <h2 class="section-title" style="color: white;">Fasilitas Utama SMA Cakrawala Nusantara</h2>
+      <p class="section-desc" style="color: rgba(255, 255, 255, 0.8);">Sarana pendukung kualitas edukasi fisik dan wadah pengembangan minat potensi murni murid kami di Jawa Barat.</p>
+    </div>
+
+    <div id="fasilitas-grid" class="grid grid-1 sm-grid-2 lg-grid-4">
+      <!-- 1. Grand Auditorium -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782903386133-80267b53-fc48-4673-8dc9-d3259a5c51e3.jpeg" alt="Grand Auditorium" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3EAUDITORIUM%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">EVENT</div>
+        </div>
+        <div class="facility-content">
+          <h3>Auditorium</h3>
+          <p>Kapasitas hingga 1.500 orang, dilengkapi panggung megah, LED videotron, dan sound system profesional.</p>
+        </div>
+      </div>
+
+      <!-- 2. Laboratorium Sains Premium -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782903867528-a0701a59-95a6-46c5-8f12-c28de8369a3a.jpeg" alt="Laboratorium Sains Premium" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3ELAB SAINS%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">SAINS</div>
+        </div>
+        <div class="facility-content">
+          <h3>Laboratorium Sains</h3>
+          <p>Laboratorium Fisika, Kimia, dan Biologi berstandar internasional dengan peralatan modern dan smart display.</p>
+        </div>
+      </div>
+
+      <!-- 3. Digital Computer Center -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782903908146-e83cde34-0b93-4762-b6a0-1fb2eb7082b1.jpeg" alt="Digital Computer Center" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3ELAB KOMPUTER%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">TEKNOLOGI</div>
+        </div>
+        <div class="facility-content">
+          <h3>Computer Center</h3>
+          <p>60 unit komputer performa tinggi dengan internet fiber optik 100 Mbps dan perangkat multimedia modern.</p>
+        </div>
+      </div>
+
+      <!-- 4. Executive Library Center -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782904006265-4a910a8c-2f47-45df-8749-4bb44b84cb59.jpeg" alt="Executive Library Center" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3EPERPUSTAKAAN%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">LITERASI</div>
+        </div>
+        <div class="facility-content">
+          <h3>Executive Library</h3>
+          <p>Koleksi lebih dari 10.000 buku, e-library, ruang diskusi, dan area membaca premium yang nyaman.</p>
+        </div>
+      </div>
+
+      <!-- 5. Sport Center Indoor & Outdoor -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782903946091-31eb9e30-c237-4f7e-a41c-af67de2570b0.jpeg" alt="Sport Center" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3ELAPANGAN%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">OLAHRAGA</div>
+        </div>
+        <div class="facility-content">
+          <h3>Sport Center Indoor & Outdoor</h3>
+          <p>Lapangan basket, futsal, voli, dan area olahraga modern berstandar kompetisi.</p>
+        </div>
+      </div>
+
+      <!-- 6. Healthy Food Court -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782903826009-e7bceae5-fa6d-400c-8363-a7b08adac9f3.jpeg" alt="Healthy Food Court" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3EKANTIN%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">KULINER</div>
+        </div>
+        <div class="facility-content">
+          <h3>Healthy Food Court</h3>
+          <p>Kantin modern dengan konsep food court, menu bergizi, area nyaman, dan standar kebersihan tinggi.</p>
+        </div>
+      </div>
+
+      <!-- 7. Medical Center -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782904035620-9eab2114-5637-49a3-a53e-0494e1e2c55f.jpeg" alt="Medical Center" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3EUKS%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">KESEHATAN</div>
+        </div>
+        <div class="facility-content">
+          <h3>Medical Center</h3>
+          <p>Unit kesehatan sekolah modern dengan tenaga medis profesional dan fasilitas penanganan pertama.</p>
+        </div>
+      </div>
+
+      <!-- 8. Integrated Security System -->
+      <div class="facility-card">
+        <div class="facility-img-wrapper">
+          <img src="https://www.image2url.com/r2/default/images/1782910631390-c4427535-5f57-424f-bb12-e68dfa7a4926.jpeg" alt="Integrated Security System" class="facility-img" loading="lazy" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 400 300%22%3E%3Crect width=%22400%22 height=%22300%22 fill=%22%23022c22%22/%3E%3Ctext x=%22200%22 y=%22150%22 text-anchor=%22middle%22 fill=%22%2334d399%22 font-size=%2224%22 font-family=%22Montserrat%22%3ESECURITY%3C/text%3E%3C/svg%3E'">
+          <div class="facility-badge">KEAMANAN</div>
+        </div>
+        <div class="facility-content">
+          <h3>Integrated Security System</h3>
+          <p>Pengawasan 24 jam menggunakan lebih dari 60 kamera CCTV dan sistem keamanan terintegrasi.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+   <!-- H. KESISWAAN & GUESTBOOK -->
+<section id="kesiswaan" class="py-section bg-slate-light">
+  <div class="container" id="spmb-section">
+    <div class="grid grid-lg-12 gap-xl align-stretch">
+
+      <!-- Left: SPMB Info -->
+      <div class="col-lg-6 admission-card">
+        <div class="admission-badge">SPMB 2026/2027</div>
+        <h2 class="admission-title">Penerimaan Calon Peserta Didik Baru SMA Cakrawala Nusantara</h2>
+        <p class="admission-desc">Penerimaan Peserta Didik Baru dilakukan transparan dan inklusif. Bergabunglah
+          bersama sekolah Green School berbasis kecerdasan ekologis modern saat ini.</p>
+
+        <div class="admission-steps">
+          <div class="step-item">
+            <div class="step-num">01</div>
+            <div class="step-text">
+              <h4>Pengajuan Akun Calon Peserta</h4>
+              <p>Dilakukan melalui portal resmi SPMB Kota Bandung online guna verifikasi data KK.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">02</div>
+            <div class="step-text">
+              <h4>Pemilihan Jalur & Sekolah</h4>
+              <p>Tersedia jalur Afirmasi, Zonasi, Prestasi Akademik atau pilihan non-akademis.</p>
+            </div>
+          </div>
+          <div class="step-item">
+            <div class="step-num">03</div>
+            <div class="step-text">
+              <h4>Lapor Diri Fisik & Profiling</h4>
+              <p>Wajib melakukan lapor diri pengisian berkas komitmen kelestarian Adiwiyata.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="admission-footer">
+    <button id="brosur-open-btn" class="btn btn-outline-white full-width">
+     <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+       <path d="M4 4v16h16"/>
+       <polyline points="8 12 12 16 16 12"/>
+       <line x1="12" y1="4" x2="12" y2="16"/>
+      </svg>
+     Lihat Brosur SPMB 2026/2027
+    </button>
+    </div>
+      </div>
+
+      <!-- Right: Guestbook Form -->
+      <div class="col-lg-6 guestbook-card">
+        <div class="section-label-sm">Hubungi Kami</div>
+        <h2 class="guestbook-title">Buku Tamu & Aspirasi Digital</h2>
+        <p class="guestbook-desc">Punya saran kemitraan atau pertanyaan tentang sekolah Green School? Kirim pesan
+          secara langsung lewat formulir ini.</p>
+
+        <form id="guestbook-form" class="guestbook-form">
+          <div class="form-row grid-2">
+            <div class="form-group">
+              <label for="nama_pengirim">Nama Lengkap*</label>
+              <input type="text" id="nama_pengirim" required placeholder="Contoh: Budi Hartono">
+            </div>
+            <div class="form-group">
+              <label for="email">Alamat Email*</label>
+              <input type="email" id="email" required placeholder="budi@example.com">
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="no_telepon">Nomor WhatsApp/Telepon</label>
+            <input type="tel" id="no_telepon" placeholder="Contoh: 081234567890">
+          </div>
+          <div class="form-group">
+            <label for="subjek">Kategori Topik / Subjek</label>
+            <select id="subjek">
+              <option value="umum">Pertanyaan Umum</option>
+              <option value="spmb">Penerimaan Siswa Baru (SPMB)</option>
+              <option value="fasilitas">Aspirasi Prasarana & Fasilitas</option>
+              <option value="koperasi">Program Hijau Adiwiyata</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="isi_pesan">Pesan Anda*</label>
+            <textarea id="isi_pesan" required rows="3"
+              placeholder="Tuliskan keluhan, masukan, atau pertanyaan Anda secara rinci..."></textarea>
+          </div>
+          <button type="submit" id="submit-btn" class="btn btn-primary full-width flex-center gap-sm">
+            <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="m22 2-7 20-4-9-9-4Z" />
+              <path d="M22 2 11 13" />
+            </svg>
+            <span>Kirim Pesan</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  </main>
+
+  <!-- J. FOOTER -->
+  <footer class="footer bg-slate-900" id="pengumuman">
+    <div class="container relative z-10">
+      <div class="grid grid-1 md-grid-12 gap-xl pb-xl">
+
+        <!-- Identity -->
+        <div class="col-md-4 footer-col">
+          <div class="footer-brand">
+            <div class="footer-logo">SMA<br>Cakrawala Nusantara</div>
+            <span>SMA Cakrawala Nusantara</span>
+          </div>
+          <p class="footer-desc">"Mewujudkan Peserta Didik yang Berakhlak Mulia, Berdaya Saing Global, & Berbudaya
+            Lingkungan Bersih di Bandung"</p>
+          <div class="footer-social">
+            <a id="footer-fb" href="#"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+              </svg></a>
+            <a id="footer-ig" href="#"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg></a>
+            <a id="footer-yt" href="#"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33 2.78 2.78 0 0 0 1.94 2c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.33 29 29 0 0 0-.46-5.33z" />
+                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" />
+              </svg></a>
+          </div>
+        </div>
+
+        <!-- Kontak -->
+        <div class="col-md-3 footer-col">
+          <h3 class="footer-heading">Kontak Sekolah</h3>
+          <ul class="footer-list">
+            <li>
+              <svg class="icon sm amber-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              <span id="footer-address">Jl. Pendidikan Bangsa No. 17 Bandung, Jawa Barat 40123</span>
+            </li>
+            <li>
+              <svg class="icon sm amber-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 极简风格，专注于核心功能，提供流畅的用户体验。
+              <svg class="icon sm amber-text" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+              </svg>
+              <a id="footer-email" href="mailto:info@smacakrawalanusantara.sch.id">info@smacakrawalanusantara.sch.id</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Data Administrasi -->
+        <div class="col-md-2 footer-col">
+          <h3 class="footer-heading">Data Administrasi</h3>
+          <ul class="footer-list admin-list">
+            <li><span>NPSN:</span><span class="amber-text">20104920</span></li>
+            <li><span>Kecamatan:</span><span class="text-white">Coblong</span></li>
+            <li><span>Kota Wilayah:</span><span class="text-white">Bandung</span></li>
+            <li><span>Provinsi:</span><span class="text-white">Jawa Barat</span></li>
+          </ul>
+        </div>
+
+        <!-- Status Jam Layanan -->
+        <div class="col-md-3 footer-col">
+          <h3 class="footer-heading">Jam Layanan</h3>
+          <div class="office-hours">
+            <p><span>Senin – Jumat :</span><span id="jam-senin-jumat" class="emerald-text font-bold">06.30 – 15.00 WIB</span></p>
+            <p><span class="slate-text">Sabtu & Minggu :</span><span class="red-text">Tutup (Libur)</span></p>
+          </div>
+
+          <div class="status-widget">
+            <span class="status-label">Status Sekretariat:</span>
+            <div class="status-indicator">
+              <span id="office-dot" class="status-dot"></span>
+              <span id="office-text" class="status-text"></span>
+            </div>
+            <p id="local-time" class="local-time-text"></p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2026 SMA Cakrawala Nusantara. All rights reserved.</p>
+        <p>Dibuat dengan dedikasi tinggi &bull; SMA Cakrawala Nusantara Developer Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NEWS MODAL (Hidden by default) -->
+  <div id="news-modal" class="modal-overlay hidden">
+    <div class="modal-content animate-pop">
+      <div class="modal-header-img">
+        <img id="modal-img" src="" alt="News Image">
+        <button id="modal-close" class="modal-close-btn" aria-label="Tutup"><svg class="icon" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg></button>
+      </div>
+      <div class="modal-body">
+        <div class="modal-meta">
+          <span class="flex-center gap-xs"><svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10" />
+              <polyline points="12 6 12 12 16 14" />
+            </svg><span id="modal-date"></span></span>
+          <span id="modal-category" class="modal-badge"></span>
+        </div>
+        <h3 id="modal-title" class="modal-title"></h3>
+        <div class="modal-desc">
+          <p id="modal-excerpt" class="font-bold text-slate-800"></p>
+          <div id="berita-content-container" class="berita-content"></div>
+        </div>
+        <div class="modal-footer">
+          <button id="modal-close-footer" class="btn btn-primary">Tutup Artikel</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<!-- ============================================================
+     MODAL BROSUR SPMB
+     ============================================================ -->
+<div id="brosur-modal" class="modal-overlay hidden">
+  <div class="modal-content brosur-modal-content animate-pop">
+    <div class="modal-header-img brosur-modal-header">
+      <button id="brosur-modal-close" class="modal-close-btn" aria-label="Tutup Brosur">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div class="modal-body brosur-modal-body">
+      <div class="brosur-image-container">
+        <img 
+          id="brosur-image" 
+          src="https://cdn.phototourl.com/free/2026-07-01-5e618507-cca8-42a7-a666-98bca27c8367.png"
+          alt="Brosur SPMB SMA Cakrawala Nusantara 2026/2027" 
+          class="brosur-image"
+          loading="lazy"
+        >
+      </div>
+      <div class="brosur-footer">
+        <div class="brosur-info">
+          <span class="brosur-badge">📄 SPMB 2026/2027</span>
+          <span class="brosur-title">Panduan Penerimaan Siswa Baru</span>
+        </div>
+        <div class="brosur-actions">
+          <button id="brosur-download-btn" class="btn btn-primary">
+            <svg class="icon sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
+            </svg>
+            Download Gambar
+          </button>
+          <button id="brosur-modal-close-footer" class="btn btn-outline">
+            Tutup
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>
